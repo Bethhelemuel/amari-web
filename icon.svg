@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <g id="Group_11" data-name="Group 11" transform="translate(-431 -950)">
+    <rect id="Rectangle_15" data-name="Rectangle 15" width="32" height="32" rx="6" transform="translate(431 950)"/>
+    <g id="Group_10" data-name="Group 10" transform="translate(34 -177)">
+      <g id="Group_8" data-name="Group 8" transform="translate(406.811 1136)">
+        <circle id="Ellipse_3" data-name="Ellipse 3" cx="7" cy="7" r="7" transform="translate(0.189)" fill="#ff0101"/>
+        <circle id="Ellipse_4" data-name="Ellipse 4" cx="6" cy="6" r="6" transform="translate(1.189 1)" fill="#ff0101"/>
+      </g>
+      <g id="Group_9" data-name="Group 9" transform="translate(405 1136)">
+        <circle id="Ellipse_3-2" data-name="Ellipse 3" cx="7" cy="7" r="7" fill="#03a9f3"/>
+        <circle id="Ellipse_4-2" data-name="Ellipse 4" cx="6" cy="6" r="6" transform="translate(1 1)" fill="#03a9f3"/>
+      </g>
+      <g id="Group_7" data-name="Group 7" transform="translate(405.906 1136)">
+        <circle id="Ellipse_3-3" data-name="Ellipse 3" cx="7" cy="7" r="7" transform="translate(0.094)" fill="#fff"/>
+        <circle id="Ellipse_4-3" data-name="Ellipse 4" cx="5" cy="5" r="5" transform="translate(2.094 2)"/>
+      </g>
+    </g>
+  </g>
+</svg>
